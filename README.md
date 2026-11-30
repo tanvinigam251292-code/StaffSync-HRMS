@@ -129,10 +129,12 @@ The backend uses an MVC-style structure with models, controllers, and routes.
 
 ## Author
 
-## Project Demo Video
+Developed as an academic project.
+
+ ## Project Demo Video
 
 Watch the StaffSync project demonstration here:
 
 [Click here to watch the StaffSync Demo Video](https://drive.google.com/file/d/1jWlPDoHJBgyESoVXI1kIVxEx_Cse9Pl8/view?usp=sharing)
 
-Developed as an academic project.
+
